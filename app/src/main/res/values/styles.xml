@@ -1,0 +1,8 @@
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#303030</item>
+        <item name="colorPrimaryDark">#191919</item>
+        <item name="colorAccent">#555555</item>
+        <item name="android:windowBackground">#F7F7F7</item>
+    </style>
+</resources>

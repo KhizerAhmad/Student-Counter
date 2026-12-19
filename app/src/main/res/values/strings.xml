@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Student Counter</string>
+    <string name="student_records">Student Records</string>
+    <string name="student_name">Name of student</string>
+    <string name="section">Class section</string>
+    <string name="add_student">Add Student</string>
+    <string name="show_students">Show Students</string>
+    <string name="loading">Loading...</string>
+</resources>
